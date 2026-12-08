@@ -1,0 +1,7 @@
+/project/MDK(V5)/Objects/
+/project/MDK(V5)/Listings/
+/project/MDK(V5)/*_Objects/
+/project/MDK(V5)/*_Listings/
+/project/MDK(V5)/*.uvguix.*
+/project/MDK(V5)/*.uvoptx
+*.bak
